@@ -1,0 +1,38 @@
+# Dados do PTB-XL (baixados pelo notebook 01) e caches gerados
+ptbxl.zip
+ptbxl/*
+!ptbxl/modelos/
+ptbxl/modelos/melhorias/
+*.npy
+*.npz
+*.dat
+*.hea
+
+# Código dos experimentos no NPAD
+/npad/
+
+# Apresentação
+/apresentacao/
+
+# Predições brutas dos treinos no NPAD (o resumo fica em resultados/npad/*.csv e execucoes/*/resultado.json)
+resultados/npad/execucoes/*/pred_*.npy
+
+# Logs de treino do CatBoost
+catboost_info/
+
+# Enunciado da disciplina
+Canvas_ML_-_Triagem_de_ECG.docx
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+/npad/

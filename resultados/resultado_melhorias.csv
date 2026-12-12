@@ -1,0 +1,3 @@
+,AUC macro,F1 macro,Recall MI,Precisão MI,AUC HYP
+"CNN 1D, 1 modelo (como na Parte 2)",0.927,0.745,0.855,0.662,0.904
+"Ensemble, janelas de 2,5 s, calibrado",0.931,0.752,0.845,0.655,0.908

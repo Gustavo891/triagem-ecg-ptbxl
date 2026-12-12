@@ -1,0 +1,2 @@
+melhor,referencia,dif_auc,ic95_inf,ic95_sup
+top 5 configurações,cnn1d_100hz_lr0.003_filtros32_kernel11_dropout0.3,0.005248993165207583,0.0037356487445927232,0.00667466873965373

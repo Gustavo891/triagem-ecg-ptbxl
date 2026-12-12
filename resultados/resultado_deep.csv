@@ -1,0 +1,4 @@
+,macro AUC,macro F1,macro Recall,MI AUC,MI F1,MI Recall
+CNN1D,0.928,0.748,0.789,0.928,0.736,0.853
+ResNet1D,0.923,0.738,0.775,0.919,0.723,0.835
+Baseline (Parte 1),0.819,0.599,0.705,0.808,0.569,0.827
